@@ -1,4 +1,11 @@
 .agents/
 scratch/
-Productos e información importante negocio/
+Productos e informaciï¿½n importante negocio/
 *.docx
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
