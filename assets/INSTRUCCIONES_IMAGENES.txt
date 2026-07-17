@@ -1,0 +1,17 @@
+Instrucciones para añadir imágenes reales de la Farmacia Anna Domingo Delclós:
+
+Para que la web muestre fotografías reales en lugar de las ilustraciones vectoriales de reserva, simplemente guarda las fotos que desees con los siguientes nombres en esta misma carpeta (assets/):
+
+1. hero-pharmacy.jpg -> Imagen de cabecera de la página de inicio (interior de la farmacia, estanterías, etc.).
+2. team.jpg          -> Imagen del equipo de farmacéuticos (para la sección "Nosotros").
+3. cat-dermo.jpg     -> Foto de producto/estética para la categoría Dermocosmética.
+4. cat-capilar.jpg   -> Foto de producto/estética para la categoría Capilar.
+5. cat-bucal.jpg     -> Foto de producto/estética para la categoría Bucal.
+6. cat-pediatria.jpg -> Foto de producto/estética para la categoría Pediatría.
+7. cat-bienestar.jpg -> Foto de producto/estética para la categoría Bienestar.
+8. cat-respiratorio.jpg -> Foto de producto/estética para la categoría Respiratorio.
+9. cat-sexual.jpg     -> Foto de producto/estética para la categoría Salud Sexual.
+
+Formatos recomendados:
+- Se recomienda usar imágenes JPG de alta calidad optimizadas para web (menos de 300 KB por archivo).
+- La web detectará automáticamente si las imágenes existen en esta carpeta. Si alguna no está, mostrará el icono vectorial correspondiente con el color corporativo de forma fluida y elegante.
