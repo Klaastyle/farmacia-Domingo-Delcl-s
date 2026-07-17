@@ -1676,6 +1676,16 @@ footer h3, footer h4 {
     .mobile-toggle {
         display: flex;
     }
+    .logo-text {
+        display: none !important;
+    }
+    .logo-img {
+        width: 55px;
+        height: 55px;
+    }
+    .nav-actions {
+        gap: 10px;
+    }
 }
 
 @media (max-width: 480px) {

@@ -455,7 +455,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const waMessage = lang === 'ca'
                 ? encodeURIComponent(`Hola! He vist el vostre catàleg web i m'agradaria consultar la disponibilitat de: ${name} (${p.brand}) de la categoria ${subcategory}. Moltes gràcies!`)
                 : encodeURIComponent(`¡Hola! He visto vuestro catálogo web y me gustaría consultar disponibilidad de: ${name} (${p.brand}) de la categoría ${subcategory}. ¡Gracias!`);
-            const waLink = `https://wa.me/34938483874?text=${waMessage}`;
+            const waLink = `https://wa.me/34606898749?text=${waMessage}`;
 
             // Obtener la ruta relativa a la raíz a partir de la ubicación de app.js en el HTML actual
             const scriptTag = document.querySelector('script[src*="app.js"]');
